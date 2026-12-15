@@ -98,3 +98,4 @@
   <a href="https://www.facebook.com/profile.php?id=61594694219637"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
 </p>
 <!-- Profil mis à jour le 15/12/2026 -->
+<!-- Merci de votre visite -->
