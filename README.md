@@ -12,19 +12,7 @@
 
 ---
 
-### 🙋 À propos de moi
 
-Développeur **full stack** formé en **Génie Logiciel** à l'ISMAT de Yaoundé, je construis des applications web et mobiles complètes : je conçois l'**API**, l'**interface** et la **base de données**, puis je mets l'application **en ligne**.
-
-Je pars d'un besoin concret, comme pointer sa présence ou gérer un laboratoire, et j'en fais une application que les gens utilisent au quotidien.
-
-- 💼 Stage de développeur backend chez **NCL Unlimited** : backend de l'application mobile HEMLE et automatisations avec **n8n**
-- 🚀 Dernier projet en ligne : **PresenceNCL**, une application de pointage par QR code (Spring Boot, Ionic, PostgreSQL, GitHub Actions)
-- 🎓 Certifié **JavaScript Developer** (freeCodeCamp) et **n8n Quickstart** (n8n)
-- 📍 Basé à **Yaoundé, Cameroun**
-- 🤝 Disponible pour un **stage**, une **mission freelance** ou un **poste de développeur full stack**
-
----
 
 ### 🛠️ Compétences
 
@@ -68,20 +56,6 @@ Je pars d'un besoin concret, comme pointer sa présence ou gérer un laboratoire
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
 </p>
 
----
-
-### 🚀 Projets phares
-
-| Projet | Description | Stack | Liens |
-|---|---|---|---|
-| **PresenceNCL** | Pointage par QR code : l'employé scanne le code d'une borne, l'administrateur suit présences, retards, congés et rapports. SaaS disponible sur contact. | Spring Boot · Ionic · PostgreSQL · GitHub Actions | [Backend](https://github.com/damso667/PresenceNCL_Backend) · [Frontend](https://github.com/damso667/PresenceNCL_Frontend) |
-| **QALF SHOP** | Boutique en ligne installable (PWA) avec paiement MTN Mobile Money et Orange Money, et back-office complet. | Angular 20 · Spring Boot 4 · PostgreSQL | [Démo](https://qalf-shop.vercel.app) · [Front](https://github.com/damso667/e-commerceFront) · [API](https://github.com/damso667/e-commerceBd) |
-| **Gestion de laboratoire hospitalier** | Analyses, prescriptions et facturation, avec accès par rôle (médecin, technicien, caissière). Stage chez MCA Conseils. | Spring Boot · Angular · MySQL · JWT | [Démo](https://mon-projet-frontend-9b5q.vercel.app/login) · [Code](https://github.com/damso667/mon-projet-frontend) |
-| **QALF Banque** | Gestion de comptes bancaires et virements, avec trois rôles (administrateur, utilisateur, caissière). | Spring Boot · Angular · MySQL · JWT | [Démo](https://projet-banque-front.vercel.app/) |
-| **QALF DEV Motion Studio** | Agent monteur vidéo livré comme plugin Claude Code : vidéos de marque en motion design et montage de vidéos filmées. | Claude Code · Remotion · FFmpeg | Privé, sur invitation |
-| **ShareMusic** | Plateforme pour découvrir, écouter et partager des morceaux avec la communauté. | PHP · MySQL | [Démo](https://sharemusique.nfy.fyi/) · [Code](https://github.com/damso667/shareMusique) |
-
----
 
 ### 📊 Statistiques GitHub
 
@@ -97,6 +71,18 @@ Je pars d'un besoin concret, comme pointer sa présence ou gérer un laboratoire
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=damso667&theme=redical&hide_border=true" alt="Graphique d'activité" />
 </p>
+
+
+### 🚀 Projets phares
+
+| Projet | Description | Stack | Liens |
+|---|---|---|---|
+| **PresenceNCL** | Pointage par QR code : l'employé scanne le code d'une borne, l'administrateur suit présences, retards, congés et rapports. SaaS disponible sur contact. | Spring Boot · Ionic · PostgreSQL · GitHub Actions | [Backend](https://github.com/damso667/PresenceNCL_Backend) · [Frontend](https://github.com/damso667/PresenceNCL_Frontend) |
+| **QALF SHOP** | Boutique en ligne installable (PWA) avec paiement MTN Mobile Money et Orange Money, et back-office complet. | Angular 20 · Spring Boot 4 · PostgreSQL | [Démo](https://qalf-shop.vercel.app) · [Front](https://github.com/damso667/e-commerceFront) · [API](https://github.com/damso667/e-commerceBd) |
+| **Gestion de laboratoire hospitalier** | Analyses, prescriptions et facturation, avec accès par rôle (médecin, technicien, caissière). Stage chez MCA Conseils. | Spring Boot · Angular · MySQL · JWT | [Démo](https://mon-projet-frontend-9b5q.vercel.app/login) · [Code](https://github.com/damso667/mon-projet-frontend) |
+| **QALF Banque** | Gestion de comptes bancaires et virements, avec trois rôles (administrateur, utilisateur, caissière). | Spring Boot · Angular · MySQL · JWT | [Démo](https://projet-banque-front.vercel.app/) |
+| **QALF DEV Motion Studio** | Agent monteur vidéo livré comme plugin Claude Code : vidéos de marque en motion design et montage de vidéos filmées. | Claude Code · Remotion · FFmpeg | Privé, sur invitation |
+| **ShareMusic** | Plateforme pour découvrir, écouter et partager des morceaux avec la communauté. | PHP · MySQL | [Démo](https://sharemusique.nfy.fyi/) · [Code](https://github.com/damso667/shareMusique) |
 
 ---
 
